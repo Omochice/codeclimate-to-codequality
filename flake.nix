@@ -168,7 +168,7 @@
               }
               ''
                 cd $src
-                actionlint .github/workflows/*.yaml
+                actionlint -config-file .github/actionlint.yaml .github/workflows/*.yaml
                 ghalint run
                 zizmor .github/workflows .github/actions
                 touch $out
